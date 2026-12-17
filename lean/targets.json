@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-014244-C7EC-AdmissibleSequenceMinimumMeanAsymptotic",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d0e816460f98c7f3edbfad7d967a3816d975724a9992913f02e1ac012b58d78f",
+      "source": {
+        "revision": "8377626d0b6eb236caab6458b8a3bc44858c09ba",
+        "path": "README.md",
+        "sha256": "0aeb0a24077a367e960e6378f5717a7aa41f9f2961fc74be94d492efa5039829",
+        "authors": [
+          "Thomas F. Bloom"
+        ],
+        "locator": "Erdős Problem 1204, commentary paragraph beginning “It is trivial”, the display immediately after “and so it is likely that”. The underlying question is on printed page 108, Section 6, item 5, equation (6) of Erdős’s survey.",
+        "prior_credit": "P. D. T. A. Elliott studied the least possible largest term. Erdős conjectured its leading coefficient in the paragraph after equation (5) and separately asked for the minimum average in equation (6). Bloom’s index commentary gives the coefficient one half for the minimum average."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $k$, let $B(k)=\\min \\frac{a_1+\\cdots+a_k}{k}$, with the minimum over all admissible sequences of length $k$. The conjecture is $$B(k)\\sim \\frac{k\\log k}{2}\\qquad(k\\to\\infty).$$",
+          "title": "Asymptotic conjecture for the minimum average of admissible sequences",
+          "value": "Determine whether the least attainable average has the precise leading term predicted in the commentary."
+        },
+        "zh": {
+          "statement": "对每个正整数 $k$，设 $B(k)=\\min \\frac{a_1+\\cdots+a_k}{k}$，其中最小值在所有长度为 $k$ 的可容许序列中取得。猜想是 $$B(k)\\sim \\frac{k\\log k}{2}\\qquad(k\\to\\infty).$$",
+          "title": "可容许序列最小平均值的渐近猜想",
+          "value": "判定可容许序列的最小平均值是否具有索引评论所预测的精确主项。"
+        }
+      }
+    }
+  }
 }
